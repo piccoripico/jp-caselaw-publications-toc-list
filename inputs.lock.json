@@ -1,0 +1,32 @@
+{
+  "rdf_hyakusen": {
+    "file": "ndl-hyakusen.rdf.gz",
+    "bytes": 138389,
+    "sha256": "b15e5c2fd5a850e25a58cf243800a941fbdd61b0572c8694f42a65193c75a857"
+  },
+  "rdf_watch": {
+    "file": "ndl-watch.rdf.gz",
+    "bytes": 120248,
+    "sha256": "b4135fe0428e423ec73bf878c2c868d37f7481528b76e9582deba8311bf1e5b8"
+  },
+  "rdf_remarks": {
+    "file": "ndl-remarks.rdf.gz",
+    "bytes": 63246,
+    "sha256": "92ebcda23c7c8c4b6d2494a1996c7ce3c831dd617f58dfb025471ef4ba55eaba"
+  },
+  "rdf_hoso_jiho": {
+    "file": "ndl-hoso-jiho.rdf.gz",
+    "bytes": 730399,
+    "sha256": "3f9dd613d1575904c91067e049d57ee5294b085d3a8d73ff4db6f31ecbafa7af"
+  },
+  "rdf_jurist": {
+    "file": "ndl-jurist.rdf.gz",
+    "bytes": 2527818,
+    "sha256": "33aa5fc2934af98ed3b7a2feaa2b7245d845095a999c4bfe9b9b796339e06e17"
+  },
+  "supplement": {
+    "file": "supplement.json",
+    "bytes": 3942920,
+    "sha256": "7eb5faf0f048b9c31c207b8e170654557552f5e30cfb2cc2e0f0754f44ad62f8"
+  }
+}
